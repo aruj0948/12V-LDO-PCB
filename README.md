@@ -39,3 +39,12 @@ A two-layer power regulation PCB designed in Altium Designer as a hands-on elect
 The schematic and PCB layout have been developed, with no short circuits or unrouted nets reported in the latest confirmed design rule check.
 
 Physical fabrication, functional testing and final manufacturing verification have not yet been completed.
+
+## 3D PCB Model
+![3D PCB Model](pcb-3d.png)
+
+## Circuit Schematic
+![Circuit Schematic](schematic.png)
+
+## PCB Layout
+![PCB Layout](pcb-layout.png)
